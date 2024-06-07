@@ -15,9 +15,11 @@ OpenRecall captures screen activity using advanced local open-source models for 
 - **Privacy:** By processing all data on-device, we ensure user privacy and avoid the potential risks associated with cloud-based services.
 
 **Future Goals:**
+- **Encryption:** We are looking into ways to securely encrypt history with methods such as TPM (Trusted Platform Module) which is available on some motherboards or Secure Enclave (Apple) or perhaps even external hardware USB keys such as YubiKey et al.
+- **Improved Search UX**: The presentation layer for searching and presenting results will be further refined.
 - **Visual Search:** We are enhancing capabilities for searching visual content.
+- **App allow/deny listing:** excluding certain apps from recordings.
 - **Audio Transcription:** We plan to integrate searchable audio content, broadening the scope of data accessibility.
-
 **Security and Privacy:**
 Our focus remains on local processing, transparency through open-source development, and high standards for security and privacy. User-driven enhancements and community feedback are integral to our development process.
 
