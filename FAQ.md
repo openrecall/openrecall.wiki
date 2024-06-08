@@ -1,5 +1,3 @@
-# OpenRecall FAQ
-
 ## What is OpenRecall and how does it work?
 OpenRecall is an advanced screen activity capture tool that uses local open-source models for text detection, recognition, and semantic embedding. It makes the captured content searchable, going beyond simple screen recording by intelligently processing and understanding screen content.
 
